@@ -1,0 +1,30 @@
+{
+  "name": "sebi-order-decoder",
+  "owner": {
+    "name": "Abhilash Rathod",
+    "url": "https://github.com/VitruvianBrain/sebi-order-decoder"
+  },
+  "plugins": [
+    {
+      "name": "sebi-order-decoder",
+      "source": "./",
+      "description": "Turn a long SEBI enforcement order into a plain story: status first, timeline, how it was caught, penalty table, lesson \u2014 no advice.",
+      "version": "0.2.0",
+      "author": {
+        "name": "Abhilash Rathod"
+      },
+      "homepage": "https://github.com/VitruvianBrain/sebi-order-decoder#readme",
+      "repository": "https://github.com/VitruvianBrain/sebi-order-decoder",
+      "license": "MIT",
+      "category": "productivity",
+      "keywords": [
+        "india",
+        "markets",
+        "sebi",
+        "skills",
+        "compliance",
+        "sebi-order-decoder"
+      ]
+    }
+  ]
+}
