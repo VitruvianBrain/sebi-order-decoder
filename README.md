@@ -12,6 +12,33 @@ Generic chat invents numbers, buries red flags, and drifts into soft advice. Thi
 
 ---
 
+## About
+
+**SEBI Order Decoder** is an [Agent Skill](https://github.com/vercel-labs/skills) that turns a long **SEBI enforcement order** (adjudication, WTM, settlement, interim) into a plain, structured story a non-lawyer can follow.
+
+### Problem it solves
+Generic summaries mix interim and final facts, drop paragraph cites, call people “guilty” beyond the order’s wording, or skip whether the order can go to SAT (including settlement orders under SEBI Act s.15JB(4)).
+
+### What this repo is
+- One runnable skill: [`skills/sebi-order-decoder/SKILL.md`](./skills/sebi-order-decoder/SKILL.md)
+- Fixed output order: **status first** → five-line story → timeline → how SEBI caught it → rule → penalty/settlement table → defences → lesson (retail / intermediary / compliance) → educational disclaimer
+- Worked example on a public order under [`examples/`](./examples/)
+- Shared Market Skills rules in [`shared/`](./shared/)
+
+### Who it is for
+People studying Indian market abuse and enforcement, compliance learners, and agent users who want **paragraph-cited** educational summaries. Not legal advice. Not a registered research or advisory product. Personal project — not related to any employer.
+
+### What you should attach
+The official SEBI order PDF from sebi.gov.in (Enforcement / Orders), not a news rewrite.
+
+### Install
+```bash
+npx skills add VitruvianBrain/sebi-order-decoder
+```
+Then restart the agent, attach the order, and run `/sebi-order-decoder`.
+
+Part of the **Market Skills** set (six separate repos, same standard). See sibling links below.
+
 ## What you give / what you get
 
 | Give it | You get |
